@@ -6,7 +6,11 @@ Pick where you're getting on and where you're going. The app works out the route
 
 You can tell it when you reach a station, or turn on location and let it work that out. GPS is hopeless underground, so when it isn't sure, it doesn't guess. It can also nudge you before you need to change lines or get off.
 
-Most of the time it's just a little train and the number of stops left:
+Choosing a trip looks like this:
+
+<img src="docs/screenshots/route.jpg" width="300" alt="Route from Knowledge Park to Noida Sec-18: about 53 minutes, 21 stops, 1 change, using the Aqua and Blue lines">
+
+Once you're moving, the Dynamic Island takes over. Most of the time it's just a little train and the number of stops left:
 
 <img src="docs/screenshots/island-compact.jpg" width="400" alt="Dynamic Island showing a train icon and 21 stops left">
 
