@@ -6,9 +6,60 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		014FD258308D0DAB00AFBD8F /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 014FD257308D0DAB00AFBD8F /* WidgetKit.framework */; };
+		014FD25A308D0DAB00AFBD8F /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 014FD259308D0DAB00AFBD8F /* SwiftUI.framework */; };
+		014FD26B308D0DAC00AFBD8F /* MetroCompanionWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 014FD255308D0DAB00AFBD8F /* MetroCompanionWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA00000000000000000000D2 /* GTFS in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000D1 /* GTFS */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		014FD269308D0DAC00AFBD8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 014FD254308D0DAB00AFBD8F;
+			remoteInfo = MetroCompanionWidgetExtension;
+		};
+		AA0000000000000000000008 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000100000000;
+			remoteInfo = MetroCompanion;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		014FD26C308D0DAC00AFBD8F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				014FD26B308D0DAC00AFBD8F /* MetroCompanionWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* MetroCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MetroCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		014FD255308D0DAB00AFBD8F /* MetroCompanionWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MetroCompanionWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		014FD257308D0DAB00AFBD8F /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		014FD259308D0DAB00AFBD8F /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		AA0000000000000000000003 /* MetroCompanionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MetroCompanionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA00000000000000000000D1 /* GTFS */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GTFS; path = Resources/GTFS; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		014FD26F308D0DAC00AFBD8F /* Exceptions for "MetroCompanionWidget" folder in "MetroCompanionWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 014FD254308D0DAB00AFBD8F /* MetroCompanionWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		000000000000000000000010 /* MetroCompanion */ = {
@@ -16,10 +67,40 @@
 			path = MetroCompanion;
 			sourceTree = "<group>";
 		};
+		014FD25B308D0DAB00AFBD8F /* MetroCompanionWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				014FD26F308D0DAC00AFBD8F /* Exceptions for "MetroCompanionWidget" folder in "MetroCompanionWidgetExtension" target */,
+			);
+			path = MetroCompanionWidget;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000001 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000002 /* MetroCompanionTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MetroCompanionTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		000000000000000130000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		014FD252308D0DAB00AFBD8F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				014FD25A308D0DAB00AFBD8F /* SwiftUI.framework in Frameworks */,
+				014FD258308D0DAB00AFBD8F /* WidgetKit.framework in Frameworks */,
+			);
+		};
+		AA0000000000000000000006 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
 			);
@@ -31,6 +112,11 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000010 /* MetroCompanion */,
+				014FD25B308D0DAB00AFBD8F /* MetroCompanionWidget */,
+				AA0000000000000000000001 /* Shared */,
+				AA0000000000000000000002 /* MetroCompanionTests */,
+				AA00000000000000000000D1 /* GTFS */,
+				014FD256308D0DAB00AFBD8F /* Frameworks */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -39,8 +125,19 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000120 /* MetroCompanion.app */,
+				014FD255308D0DAB00AFBD8F /* MetroCompanionWidgetExtension.appex */,
+				AA0000000000000000000003 /* MetroCompanionTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		014FD256308D0DAB00AFBD8F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				014FD257308D0DAB00AFBD8F /* WidgetKit.framework */,
+				014FD259308D0DAB00AFBD8F /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -53,16 +150,61 @@
 				000000000000000120000000 /* Sources */,
 				000000000000000130000000 /* Frameworks */,
 				000000000000000140000000 /* Resources */,
+				014FD26C308D0DAC00AFBD8F /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
+			dependencies = (
+				014FD26A308D0DAC00AFBD8F /* PBXTargetDependency */,
+			);
 			fileSystemSynchronizedGroups = (
 				000000000000000000000010 /* MetroCompanion */,
+				AA0000000000000000000001 /* Shared */,
 			);
 			name = MetroCompanion;
 			productName = MyApp;
 			productReference = 000000000000000000000120 /* MetroCompanion.app */;
 			productType = "com.apple.product-type.application";
+		};
+		014FD254308D0DAB00AFBD8F /* MetroCompanionWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 014FD270308D0DAC00AFBD8F /* Build configuration list for PBXNativeTarget "MetroCompanionWidgetExtension" */;
+			buildPhases = (
+				014FD251308D0DAB00AFBD8F /* Sources */,
+				014FD252308D0DAB00AFBD8F /* Frameworks */,
+				014FD253308D0DAB00AFBD8F /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				014FD25B308D0DAB00AFBD8F /* MetroCompanionWidget */,
+				AA0000000000000000000001 /* Shared */,
+			);
+			name = MetroCompanionWidgetExtension;
+			productName = MetroCompanionWidgetExtension;
+			productReference = 014FD255308D0DAB00AFBD8F /* MetroCompanionWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AA0000000000000000000004 /* MetroCompanionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000A /* Build configuration list for PBXNativeTarget "MetroCompanionTests" */;
+			buildPhases = (
+				AA0000000000000000000005 /* Sources */,
+				AA0000000000000000000006 /* Frameworks */,
+				AA0000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000009 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000002 /* MetroCompanionTests */,
+			);
+			name = MetroCompanionTests;
+			productName = MetroCompanionTests;
+			productReference = AA0000000000000000000003 /* MetroCompanionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -71,11 +213,18 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
+				LastSwiftUpdateCheck = 2700;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					000000000000000100000000 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					014FD254308D0DAB00AFBD8F = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					AA0000000000000000000004 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 000000000000000100000000;
 					};
 				};
 			};
@@ -94,12 +243,25 @@
 			projectRoot = "";
 			targets = (
 				000000000000000100000000 /* MetroCompanion */,
+				014FD254308D0DAB00AFBD8F /* MetroCompanionWidgetExtension */,
+				AA0000000000000000000004 /* MetroCompanionTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		000000000000000140000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				AA00000000000000000000D2 /* GTFS in Resources */,
+			);
+		};
+		014FD253308D0DAB00AFBD8F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		AA0000000000000000000007 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
 			);
@@ -112,7 +274,30 @@
 			files = (
 			);
 		};
+		014FD251308D0DAB00AFBD8F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		AA0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		014FD26A308D0DAC00AFBD8F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 014FD254308D0DAB00AFBD8F /* MetroCompanionWidgetExtension */;
+			targetProxy = 014FD269308D0DAC00AFBD8F /* PBXContainerItemProxy */;
+		};
+		AA0000000000000000000009 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000100000000 /* MetroCompanion */;
+			targetProxy = AA0000000000000000000008 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		000000000000000011000000 /* Debug configuration for PBXProject "MetroCompanion" */ = {
@@ -252,10 +437,14 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39ZVWJ3R9C;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/MetroCompanion-Info.plist";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "If you turn on automatic tracking, MetroCompanion uses your approximate location during a journey to confirm stations as you pass them. It works only where there is GPS signal, never shows where the train is, and is not stored or shared.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -269,7 +458,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vagishshandilya.MetroCompanion;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -289,10 +478,14 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39ZVWJ3R9C;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/MetroCompanion-Info.plist";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "If you turn on automatic tracking, MetroCompanion uses your approximate location during a journey to confirm stations as you pass them. It works only where there is GPS signal, never shows where the train is, and is not stored or shared.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -306,7 +499,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.vagishshandilya.MetroCompanion;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -318,6 +511,114 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+		014FD26D308D0DAC00AFBD8F /* Debug configuration for PBXNativeTarget "MetroCompanionWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39ZVWJ3R9C;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MetroCompanionWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MetroCompanionWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vagishshandilya.MetroCompanion.MetroCompanionWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		014FD26E308D0DAC00AFBD8F /* Release configuration for PBXNativeTarget "MetroCompanionWidgetExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39ZVWJ3R9C;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MetroCompanionWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MetroCompanionWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vagishshandilya.MetroCompanion.MetroCompanionWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000000000000000000000B /* Debug configuration for PBXNativeTarget "MetroCompanionTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39ZVWJ3R9C;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vagishshandilya.MetroCompanion.MetroCompanionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MetroCompanion.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MetroCompanion";
+			};
+			name = Debug;
+		};
+		AA000000000000000000000C /* Release configuration for PBXNativeTarget "MetroCompanionTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39ZVWJ3R9C;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vagishshandilya.MetroCompanion.MetroCompanionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MetroCompanion.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MetroCompanion";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -337,6 +638,22 @@
 			buildConfigurations = (
 				000000000000000111000000 /* Debug configuration for PBXNativeTarget "MetroCompanion" */,
 				000000000000000112000000 /* Release configuration for PBXNativeTarget "MetroCompanion" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		014FD270308D0DAC00AFBD8F /* Build configuration list for PBXNativeTarget "MetroCompanionWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				014FD26D308D0DAC00AFBD8F /* Debug configuration for PBXNativeTarget "MetroCompanionWidgetExtension" */,
+				014FD26E308D0DAC00AFBD8F /* Release configuration for PBXNativeTarget "MetroCompanionWidgetExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000000A /* Build configuration list for PBXNativeTarget "MetroCompanionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000B /* Debug configuration for PBXNativeTarget "MetroCompanionTests" */,
+				AA000000000000000000000C /* Release configuration for PBXNativeTarget "MetroCompanionTests" */,
 			);
 			defaultConfigurationName = Release;
 		};
